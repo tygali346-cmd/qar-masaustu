@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Qar Masaüstü</string>
+    <string name="tile_label">Qar Yağdır</string>
+    <string name="accessibility_service_label">Qar Masaüstü — İkon Tanıma</string>
+    <string name="accessibility_service_desc">Ana ekrandakı ikonların koordinatlarını oxuyur ki, qar dənəcikləri ikonların üstünə yığılsın. Heç bir şəxsi məlumat toplanmır.</string>
+    <string name="notif_channel_name">Qar Masaüstü Aktiv Xidmət</string>
+    <string name="notif_channel_desc">Ekran üzərində qar effektini idarə etmək üçün bildiriş</string>
+</resources>

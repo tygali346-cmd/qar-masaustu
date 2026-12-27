@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.QarMasaustu" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_night</item>
+        <item name="android:navigationBarColor">@color/bg_night</item>
+        <item name="colorPrimary">@color/ice_cyan</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg_night">#0B132B</color>
+    <color name="card_bg">#16213E</color>
+    <color name="card_stroke">#2B3A67</color>
+    <color name="ice_cyan">#38BDF8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="status_ok">#15803D</color>
+    <color name="status_warn">#B45309</color>
+</resources>
